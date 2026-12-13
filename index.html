@@ -132,6 +132,13 @@
     .hero-grid{grid-template-columns:1fr;gap:34px}
   }
 
+  .status-line{
+    margin-top:24px;padding:12px 16px;border-inline-start:2px solid var(--gold);
+    background:rgba(198,162,83,.10);border-radius:2px;
+    font-size:14px;color:#CFDBE8;max-width:60ch;
+  }
+  .step-note{margin:0 0 22px;font-size:14.5px;color:#9FB4CC;max-width:70ch}
+
   /* ---------- sections ---------- */
   section{padding:78px 0}
   .band-cream{background:var(--cream)}
@@ -356,15 +363,16 @@
       <div>
         <p class="eyebrow" data-en="Graduation project · Egypt AI &amp; IoT Challenge 2027" data-ar="مشروع تخرج · تحدي مصر للذكاء الاصطناعي وإنترنت الأشياء ٢٠٢٧">Graduation project · Egypt AI &amp; IoT Challenge 2027</p>
         <h1 data-en-html="ELLA — an Arabic voice assistant on <em>one small board</em>." data-ar-html="ELLA — مساعد صوتي بالعربية على <em>لوحة صغيرة واحدة</em>.">ELLA — an Arabic voice assistant on <em>one small board</em>.</h1>
-        <p class="lede" data-en="Hold the button, ask in Arabic, and hear the answer out loud. ELLA is a working prototype built from locally sourced parts on an ESP32 — proof that a useful AI assistant does not need a factory-made smart speaker." data-ar="اضغط على الزرار، اسأل بالعربي، واسمع الإجابة بصوت عالي. ELLA نموذج شغّال مبني من قطع متوفرة محليًا على لوحة ESP32 — دليل إن المساعد الذكي المفيد مش محتاج سبيكر غالي جاهز.">Hold the button, ask in Arabic, and hear the answer out loud. ELLA is a working prototype built from locally sourced parts on an ESP32 — proof that a useful AI assistant does not need a factory-made smart speaker.</p>
+        <p class="lede" data-en="ELLA is an Arabic voice assistant designed to run on one low-cost ESP32 board: hold the button, ask in Arabic, hear the answer. This page is the project record — and on the bench today the board, the 20 × 4 display and the serial link are the parts that are running." data-ar="ELLA مساعد صوتي عربي مصمم يشتغل على لوحة ESP32 واحدة رخيصة: اضغط الزرار، اسأل بالعربي، واسمع الإجابة. الصفحة دي سجل المشروع — واللي شغّال على الترابيزة دلوقتي هو اللوحة وشاشة ٢٠×٤ ووصلة السيريال.">ELLA is an Arabic voice assistant designed to run on one low-cost ESP32 board: hold the button, ask in Arabic, hear the answer. This page is the project record — and on the bench today the board, the 20 × 4 display and the serial link are the parts that are running.</p>
+        <div class="status-line" data-en="Status: the display and the serial link are tested on the device. Voice capture and the cloud step are the next milestone." data-ar="الحالة: الشاشة ووصلة السيريال متجرّبين على الجهاز. التقاط الصوت وخطوة السحابة هي المرحلة الجاية.">Status: the display and the serial link are tested on the device. Voice capture and the cloud step are the next milestone.</div>
         <div class="cta">
           <a class="btn gold" href="#how" data-en="See how it works" data-ar="شوف إزاي بيشتغل">See how it works</a>
           <a class="btn ghost" href="#team" data-en="Meet the team" data-ar="تعرّف على الفريق">Meet the team</a>
         </div>
         <div class="facts">
           <span><i></i><span data-en="ESP32 WROOM-32" data-ar="ESP32 WROOM-32">ESP32 WROOM-32</span></span>
-          <span><i></i><span data-en="Arabic first" data-ar="العربية أولًا">Arabic first</span></span>
-          <span><i></i><span data-en="Push to talk" data-ar="اضغط لتتكلم">Push to talk</span></span>
+          <span><i></i><span data-en="20 × 4 display" data-ar="شاشة ٢٠×٤">20 × 4 display</span></span>
+          <span><i></i><span data-en="Wi-Fi setup mode" data-ar="وضع إعداد الواي فاي">Wi-Fi setup mode</span></span>
           <span><i></i><span data-en="New Mansoura University" data-ar="جامعة المنصورة الجديدة">New Mansoura University</span></span>
         </div>
       </div>
@@ -468,6 +476,7 @@
         <p data-en="The board does the listening and the speaking. The thinking happens on a cloud AI service over Wi-Fi, so the device stays cheap and the answers keep improving without new hardware." data-ar="اللوحة بتسمع وبتتكلم. التفكير بيحصل على خدمة ذكاء اصطناعي في السحابة عبر الواي فاي، فالجهاز يفضل رخيص والإجابات تتحسن من غير هاردوير جديد.">The board does the listening and the speaking. The thinking happens on a cloud AI service over Wi-Fi, so the device stays cheap and the answers keep improving without new hardware.</p>
       </div>
 
+      <p class="step-note" data-en="This is the design path. The stages running on the bench today are the microphone input, the display and the serial link; sending audio to the AI service and playing the answer back is the milestone we are working toward." data-ar="ده المسار المصمم للمشروع. اللي شغّال على الترابيزة دلوقتي هو دخل المايك والشاشة ووصلة السيريال؛ إرسال الصوت للخدمة وتشغيل الإجابة هو الهدف اللي شغّالين عليه.">This is the design path. The stages running on the bench today are the microphone input, the display and the serial link; sending audio to the AI service and playing the answer back is the milestone we are working toward.</p>
       <div class="flow">
         <div class="step reveal">
           <h3 data-en="Speak" data-ar="اتكلم">Speak</h3>
@@ -605,8 +614,8 @@
   <section class="band-navy">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="eyebrow" data-en="What it can do" data-ar="ما يستطيعه">What it can do</p>
-        <h2 data-en="Small device, deliberate choices." data-ar="جهاز صغير، وقرارات مدروسة.">Small device, deliberate choices.</h2>
+        <p class="eyebrow" data-en="Design targets" data-ar="أهداف التصميم">Design targets</p>
+        <h2 data-en="What ELLA is designed to do." data-ar="ELLA مصمم يعمل إيه.">What ELLA is designed to do.</h2>
       </div>
       <div class="feat reveal">
         <div>
@@ -648,28 +657,28 @@
 
       <div class="status">
         <div class="col reveal">
-          <h3 data-en="Working" data-ar="شغّال">Working</h3>
+          <h3 data-en="Tested on hardware" data-ar="متجرّب على الجهاز">Tested on hardware</h3>
           <ul>
-            <li data-en="Board bring-up and firmware flashing" data-ar="تشغيل اللوحة وحرق الفيرموير">Board bring-up and firmware flashing</li>
-            <li data-en="Wi-Fi connection and setup mode" data-ar="الاتصال بالواي فاي ووضع الإعداد">Wi-Fi connection and setup mode</li>
-            <li data-en="Microphone capture and speaker output tested" data-ar="التقاط المايك وخروج الصوت متجرّبين">Microphone capture and speaker output tested</li>
-            <li data-en="Push-to-talk and I2S amplifier wiring" data-ar="زرار الكلام وتوصيلات أمبليفاير I2S">Push-to-talk and I2S amplifier wiring</li>
+            <li data-en="Board bring-up and firmware flashing over USB" data-ar="تشغيل اللوحة وحرق الفيرموير عبر USB">Board bring-up and firmware flashing over USB</li>
+            <li data-en="Wi-Fi connection and setup mode (BOOT held for 3 s)" data-ar="الاتصال بالواي فاي ووضع الإعداد (BOOT لثلاث ثواني)">Wi-Fi connection and setup mode (BOOT held for 3 s)</li>
+            <li data-en="20 × 4 display over I2C at address 0x27, with a live seconds counter" data-ar="شاشة ٢٠×٤ على I2C بالعنوان 0x27 مع عداد ثواني حي">20 × 4 display over I2C at address 0x27, with a live seconds counter</li>
+            <li data-en="Serial output at 115200 baud, with an RX counter on the display" data-ar="خروج السيريال على 115200 وعداد RX ظاهر على الشاشة">Serial output at 115200 baud, with an RX counter on the display</li>
           </ul>
         </div>
         <div class="col reveal">
-          <h3 data-en="In progress" data-ar="شغّال عليه">In progress</h3>
+          <h3 data-en="In progress" data-ar="تحت التنفيذ">In progress</h3>
           <ul>
-            <li data-en="Cleaner audio capture with a digital I2S microphone" data-ar="تقاط صوت أنضف بمايك رقمي I2S">Cleaner audio capture with a digital I2S microphone</li>
-            <li data-en="Shorter round trip between question and spoken answer" data-ar="تقليل الوقت بين السؤال والإجابة المسموعة">Shorter round trip between question and spoken answer</li>
-            <li data-en="Acrylic enclosure with the microphone and speaker openings" data-ar="علبة أكريليك بفتحات المايك والسبيكر">Acrylic enclosure with the microphone and speaker openings</li>
+            <li data-en="Microphone capture on the analog input" data-ar="التقاط الصوت على المدخل التناظري">Microphone capture on the analog input</li>
+            <li data-en="Speaker output through the I2S amplifier" data-ar="خروج الصوت عبر أمبليفاير I2S">Speaker output through the I2S amplifier</li>
+            <li data-en="Wiring the push-to-talk button into the firmware" data-ar="توصيل زرار الكلام بالفيرموير">Wiring the push-to-talk button into the firmware</li>
           </ul>
         </div>
         <div class="col reveal">
-          <h3 data-en="Next" data-ar="الخطوة الجاية">Next</h3>
+          <h3 data-en="Planned" data-ar="مخطط">Planned</h3>
           <ul>
-            <li data-en="Tuning the assistant for Egyptian Arabic in everyday use" data-ar="ضبط المساعد على العامية المصرية في الاستخدام اليومي">Tuning the assistant for Egyptian Arabic in everyday use</li>
-            <li data-en="A repeatable build guide so another team can make one" data-ar="دليل بناء متكرر عشان فريق تاني يقدر يعمله">A repeatable build guide so another team can make one</li>
-            <li data-en="Field testing outside the lab" data-ar="اختبار ميداني خارج المعمل">Field testing outside the lab</li>
+            <li data-en="Sending the recorded question to the AI service and playing the Arabic answer back" data-ar="إرسال السؤال المسجّل لخدمة الذكاء الاصطناعي وتشغيل الإجابة بالعربي">Sending the recorded question to the AI service and playing the Arabic answer back</li>
+            <li data-en="Cleaner capture with a digital I2S microphone, and Egyptian-Arabic tuning" data-ar="تقاط أنضف بمايك I2S رقمي وضبط على العامية المصرية">Cleaner capture with a digital I2S microphone, and Egyptian-Arabic tuning</li>
+            <li data-en="Acrylic enclosure and field testing outside the lab" data-ar="علبة أكريليك واختبار ميداني خارج المعمل">Acrylic enclosure and field testing outside the lab</li>
           </ul>
         </div>
       </div>
@@ -736,7 +745,6 @@
             <div class="mono-mark" aria-hidden="true">MF</div>
             <div>
               <h3>Dr. Mohamed Fathy</h3>
-              <p class="role" data-en="Academic supervisor" data-ar="المشرف الأكاديمي">Academic supervisor</p>
             </div>
           </div>
           <div class="person slim reveal">
