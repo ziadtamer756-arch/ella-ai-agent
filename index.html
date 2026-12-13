@@ -219,6 +219,7 @@
   .team-more{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .person{display:flex;gap:18px;align-items:flex-start;background:rgba(255,255,255,.04);border:1px solid rgba(198,162,83,.24);border-radius:4px;padding:24px}
   .person.slim{align-items:center;padding:20px 22px}
+  .person.slim .role{margin-bottom:0;margin-top:4px}
   .mono-mark{
     flex:0 0 auto;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;
     border:1px solid rgba(198,162,83,.6);color:var(--gold-2);font-family:var(--serif);
@@ -590,15 +591,24 @@
         <div class="team-more">
           <div class="person slim reveal">
             <div class="mono-mark" aria-hidden="true">MF</div>
-            <div><h3>Dr. Mohamed Fathy</h3></div>
+            <div>
+              <h3>Dr. Mohamed Fathy</h3>
+              <p class="role" data-en="Academic supervisor" data-ar="المشرف الأكاديمي">Academic supervisor</p>
+            </div>
           </div>
           <div class="person slim reveal">
             <div class="mono-mark" aria-hidden="true">OR</div>
-            <div><h3>Osama M. Ramadan</h3></div>
+            <div>
+              <h3>Osama M. Ramadan</h3>
+              <p class="role" data-en="Team member" data-ar="عضو فريق">Team member</p>
+            </div>
           </div>
           <div class="person slim reveal">
             <div class="mono-mark" aria-hidden="true">AA</div>
-            <div><h3>Ahmed M. Abdel Aal</h3></div>
+            <div>
+              <h3>Ahmed M. Abdel Aal</h3>
+              <p class="role" data-en="Team member" data-ar="عضو فريق">Team member</p>
+            </div>
           </div>
         </div>
       </div>
